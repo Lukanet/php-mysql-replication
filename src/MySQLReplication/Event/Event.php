@@ -140,7 +140,7 @@ class Event
         return $queryDTO;
     }
 
-    private function dispatch(EventDTO $eventDTO = null): void
+    private function dispatch(?EventDTO $eventDTO = null): void
     {
         if (null !== $eventDTO) {
             $this->eventDispatcher->dispatch($eventDTO, $eventDTO->getType());
